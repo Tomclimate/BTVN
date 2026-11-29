@@ -1,2 +1,2 @@
 # BTVN
-HELLO GAY
+LGPT
